@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Borrowbox</title>
+<meta name="description" content="A library, but for power tools. Choose a project, see what is hanging on the board, and stop owning a drill you use twice.">
+<meta property="og:title" content="Borrowbox">
+<meta property="og:description" content="A library, but for power tools. Choose a project, see what is hanging on the board, and stop owning a drill you use twice.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/borrowbox-tools/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/borrowbox-tools/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FFC800">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="t"><h1>Borrow the ladder</h1><p style="font-size:20px;max-width:40ch">Sixteen tools on one wall. If you only see an outline, a neighbor has it. Pick a project and we will light up what you need.</p></header><div class="pj" id="pj" aria-label="Projects"></div><section class="m"><div id="bd"></div><aside class="d" id="dt" aria-live="polite"></aside></section><section class="b"><div><h2>Your crate</h2><ul id="cr" style="margin-top:14px"></ul><button class="bt" id="go" style="margin-top:16px">Reserve the crate</button><p id="ms" aria-live="polite" style="margin-top:10px;font-weight:700"></p></div><div><h2>Own or borrow?</h2><label style="font-weight:700">Uses a year: <span id="uv"></span><input type="range" id="us" min="1" max="40" value="3"></label><div id="ow"></div><p id="ot" style="font-weight:700;margin-top:8px"></p></div></section><footer>Borrowbox is a fictional tool library, made as a design concept. Always read the manual that comes with a real tool.</footer>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
